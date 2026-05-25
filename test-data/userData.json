@@ -1,0 +1,9 @@
+{
+    "billingAddress": {
+        "city": "Kolkata",
+        "address1": "123 Main Street",
+        "zip": "700001",
+        "phone": "1234567890",
+        "country": "India"
+    }
+}
